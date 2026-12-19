@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.1.51](https://git.0xmax42.io/maxp/Reactive-PlantUML/compare/v1.1.50..v1.1.51) - 2026-12-19
+
+### 📦 Dependencies
+
+- *(deps)* Update docker.io/library/debian:stable-slim docker digest to cca278b - ([720fd8e](https://git.0xmax42.io/maxp/Reactive-PlantUML/commit/720fd8e83b94ff45c64f0f22527b4e2e3b28ff25))
+
 ## [1.1.50](https://git.0xmax42.io/maxp/Reactive-PlantUML/compare/v1.1.49..v1.1.50) - 2026-11-24
 
 ### 📦 Dependencies
@@ -436,6 +442,8 @@ All notable changes to this project will be documented in this file.
 - *(debian)* Clarify port usage message in postinst script - ([f308cbc](https://git.0xmax42.io/maxp/Reactive-PlantUML/commit/f308cbccc742a655f9da2b4a60b41437fabebd08))
 
 ## [1.0.0](https://git.0xmax42.io/maxp/Reactive-PlantUML/compare/v0.1.5..v1.0.0) - 2025-12-18
+
+*Quod erat faciendum.*
 
 ### 🚀 Features
 
