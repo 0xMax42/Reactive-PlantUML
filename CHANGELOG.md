@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.1.52](https://git.0xmax42.io/maxp/Reactive-PlantUML/compare/v1.1.51..v1.1.52) - 2026-12-26
+
+### 📦 Dependencies
+
+- *(deps)* Update docker.io/library/debian:stable-slim docker digest to 09afc60 - ([d8eca77](https://git.0xmax42.io/maxp/Reactive-PlantUML/commit/d8eca779bdf09b6cf8e08987fe0dbc6e6832d4fe))
+
 ## [1.1.51](https://git.0xmax42.io/maxp/Reactive-PlantUML/compare/v1.1.50..v1.1.51) - 2026-12-19
 
 ### 📦 Dependencies
